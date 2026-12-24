@@ -1,0 +1,27 @@
+{
+  "name": "opencode-web-document-preview",
+  "version": "1.0.0",
+  "description": "Browser-side PDF, DOCX, PPTX and XLSX previews for OpenCode Web",
+  "scripts": {
+    "test": "node test.mjs",
+    "build": "node build.mjs",
+    "start": "node server.mjs"
+  },
+  "keywords": [],
+  "author": "zhaoruizhe81",
+  "license": "ISC",
+  "dependencies": {
+    "@silurus/ooxml": "^0.91.2",
+    "esbuild": "^0.28.2",
+    "pdfjs-dist": "^6.5.438",
+    "playwright-core": "^1.66.1"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  },
+  "repository": "github:zhaoruizhe81/opencode-web-document-preview",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "private": true
+}

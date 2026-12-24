@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" />
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background: #edf0f2;
+      color: #263534;
+      font: 14px system-ui;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 8px;
+      border-bottom: 1px solid #dde2e4;
+      background: #fafafa;
+    }
+    button {
+      border: 1px solid #d8dfdf;
+      border-radius: 7px;
+      background: white;
+      padding: 5px 10px;
+      color: inherit;
+      font: inherit;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #e4f3ed;
+    }
+    button:disabled {
+      opacity: 0.45;
+    }
+    main {
+      flex: 1;
+      min-height: 0;
+      overflow: auto;
+    }
+    #page {
+      display: block;
+      margin: 12px auto;
+      box-shadow: 0 1px 5px #0002;
+    }
+    p {
+      position: absolute;
+      top: 40%;
+      align-self: center;
+      padding: 16px;
+      background: white;
+      border-radius: 10px;
+      max-width: 90%;
+    }
+  </style>
+  <header>
+    <button id="prev">上一页</button><span></span
+    ><button id="next">下一页</button><button id="minus">−</button
+    ><button id="fit">适宽</button><button id="plus">＋</button>
+  </header>
+  <main></main>
+  <p>正在加载预览…</p>
+  <script type="module" src="view.js"></script>
+</html>
